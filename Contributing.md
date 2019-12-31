@@ -6,8 +6,8 @@ The following is a set of guidelines for contributing to MLKit-Firebase-Android 
 
 #### Table Of Contents
 
-[How Can I Contribute?](#how-can-i-contribute)
-  * [Before Submitting A Bug Report](Before-Submitting-A-Bug-Report)
+  * [How Can I Contribute?](#how-can-i-contribute)
+  * [Before Submitting A Bug Report](#Before-Submitting-A-Bug-Report)
   * [How Do I Submit A (Good) Bug Report?](How-Do-I-Submit-A-(Good)-Bug Report?)
   * [Reporting Bugs](#reporting-bugs)
   * [Suggesting Enhancements](Suggesting-Enhancements)
