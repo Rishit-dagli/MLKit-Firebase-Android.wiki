@@ -8,3 +8,4 @@ Welcome to the MLKit-Firebase-Android wiki!
 * [Documentation](https://github.com/Rishit-dagli/MLKit-Firebase-Android/wiki/Documentation)
 * [Examples for face recognition](https://github.com/Rishit-dagli/MLKit-Firebase-Android/wiki/Examples-for-Face-recognition)
 * [Issue template](https://github.com/Rishit-dagli/MLKit-Firebase-Android/wiki/Issue-template)
+* [Licence](https://github.com/Rishit-dagli/MLKit-Firebase-Android/wiki/Licence)
